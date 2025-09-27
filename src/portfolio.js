@@ -20,13 +20,13 @@ const illustration = {
 };
 
 const greeting = {
-  username: "Fenil Darji",
-  title: "Hi all, I'm Fenil",
+  username: "Dhwani Darji",
+  title: "Hi all, I'm Dhwani",
   subTitle: emoji(
-    "A passionate Full Stack Software Developer 🚀 having an experience of building Web applications with JavaScript / Reactjs / Nodejs / Python / Flask and some other cool libraries and frameworks."
+    "A passionate Web Developer 🚀 having an experience of building Web applications with HTML / CSS / JavaScript / Reactjs / React Native  and some other cool libraries and frameworks."
   ),
   resumeLink:
-    "https://drive.google.com/file/d/1QI9ebWVFevCTyST_TxODKVrbi8R0tK-e/view?usp=sharing", // Set to empty to hide the button
+    "https://drive.google.com/file/d/1hEuw6fz68NXRkyqapG-6ygx4kPjaUtdy/view?usp=sharing", // Set to empty to hide the button
   displayGreeting: true // Set false to hide this section, defaults to true
 };
 
